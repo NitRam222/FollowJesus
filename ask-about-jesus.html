@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask About Jesus</title>
+    <link rel="stylesheet" href="css/ask-about-jesus.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="pictures/logo.png" alt="Jesus Logo">
+        </a>
+
+        <!-- Standard Navigation (Hidden on Mobile) -->
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-to-follow.html">How to Follow Christ</a></li>
+            <li><a href="questions.html">Frequently Asked Questions</a></li>
+            <li><a href="ask-about-jesus.html">Contact Us</a></li>
+        </ul>
+
+        <!-- Burger Menu Button -->
+        <div class="burger-menu" onclick="toggleMenu()">
+            ☰
+        </div>
+    </nav>
+
+    <!-- Mobile Sidebar Menu (Hidden by Default) -->
+    <div class="mobile-menu">
+        <button class="close-menu" onclick="closeMenu()">✖</button>
+        <ul>
+            <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+            <li><a href="how-to-follow.html" onclick="closeMenu()">How to Follow Christ</a></li>
+            <li><a href="questions.html" onclick="closeMenu()">Frequently Asked Questions</a></li>
+            <li><a href="ask-about-jesus.html" onclick="closeMenu()">Ask About Jesus</a></li>
+        </ul>
+    </div>
+
+    <!-- Clickable Overlay (To Close Menu When Clicking Outside) -->
+    <div class="overlay" onclick="closeMenu()"></div>
+    <header>
+        <h1>Contact Us</h1>
+        <h2>Have questions about Jesus or Christianity? Send us a message!</h2>
+        <h3>askaboutjesus.contact@gmail.com</h3>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <form id="contact-form" class="contact-form" action="https://formsubmit.co/6d3e70f07a0d87bdd51a5fd5d443c5cd"
+                method="POST">
+
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_autoresponse" value="Thanks for reaching out! We'll get back to you soon.">
+                <input type="hidden" name="_next" value="https://follow-jesus.netlify.app/thank-you">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" placeholder="Enter your message" required></textarea>
+
+                <button type="submit" class="modern-button">Send Message</button>
+                <p id="processing-message" class="hidden"></p>
+
+            </form>
+
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>2025 Christian Faith</p>
+    </footer>
+
+</body>
+
+</html>

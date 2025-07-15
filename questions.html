@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions</title>
+    <link rel="stylesheet" href="css/questions.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="pictures/logo.png" alt="Jesus Logo">
+        </a>
+
+        <!-- Standard Navigation (Hidden on Mobile) -->
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-to-follow.html">How to Follow Christ</a></li>
+            <li><a href="questions.html">Frequently Asked Questions</a></li>
+            <li><a href="ask-about-jesus.html">Contact Us</a></li>
+        </ul>
+
+        <!-- Burger Menu Button -->
+        <div class="burger-menu" onclick="toggleMenu()">
+            ☰
+        </div>
+    </nav>
+
+    <!-- Mobile Sidebar Menu (Hidden by Default) -->
+    <div class="mobile-menu">
+        <button class="close-menu" onclick="closeMenu()">✖</button>
+        <ul>
+            <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+            <li><a href="how-to-follow.html" onclick="closeMenu()">How to Follow Christ</a></li>
+            <li><a href="questions.html" onclick="closeMenu()">Frequently Asked Questions</a></li>
+            <li><a href="ask-about-jesus.html" onclick="closeMenu()">Ask About Jesus</a></li>
+        </ul>
+    </div>
+
+    <!-- Clickable Overlay (To Close Menu When Clicking Outside) -->
+    <div class="overlay" onclick="closeMenu()"></div>
+
+    <header>
+        <h1>Frequently Asked Questions About Christianity</h1>
+        <h2>Can't find what you were looking for? Contact us and
+            we can add your question!</h2>
+    </header>
+
+    <main>
+        <section class="faq">
+
+            <!-- Search Bar with Clear Button -->
+            <div class="search-container">
+                <input type="text" id="faqSearch" placeholder="Search questions..." onkeyup="searchFAQ()">
+                <span id="clearSearch" onclick="clearSearch()">✖</span>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is there historical evidence for Jesus?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Ancient historians like Josephus, Tacitus, and Pliny the Younger wrote about Jesus. The
+                        Gospels, written by eyewitnesses, confirm His life, death, and resurrection. Archaeology also
+                        supports biblical events.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How do we know the Bible is reliable?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The Bible has over 5,800 early manuscripts, far more than any other ancient text. Its
+                        accuracy is 99.5%, meaning it’s the most reliably preserved ancient document.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Can God create a stone He cannot lift?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>This is a logical contradiction, not a limitation. God’s power does not mean He can do
+                        nonsensical things (e.g., make 2+2=5). The Bible defines God's power as the ability to do
+                        all that is logically possible (Matthew 19:26).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>If God knows everything, how can He have free will?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Knowing what will happen does not remove free will. A chess master knows all possible moves,
+                        but that doesn't mean the opponent lacks freedom to choose. God's knowledge does not force
+                        His decisions.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Why did Jesus die for sins He could just forgive?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Because God is both just and merciful. Sin has consequences, and a price must be paid.
+                        Jesus took the punishment upon Himself so that humanity could be redeemed while preserving
+                        justice (Romans 6:23).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does the Bible promote slavery?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Biblical "slavery" was more like indentured servitude. Unlike other ancient cultures,
+                        the Bible regulated and protected servants, ensuring fair treatment. Christianity later led
+                        to the abolition of slavery. The Bible never promotes race-based slavery. Biblical "slavery" was
+                        often indentured servitude,
+                        not ownership of people as property. Paul commanded masters to treat servants as brothers
+                        (Philemon 1:16). Christianity led the fight to abolish slavery.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does Christianity oppress women?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Jesus radically uplifted women in His time, speaking to them as equals. The early church
+                        had female leaders, and Paul commanded men to love their wives as Christ loved the
+                        church (Ephesians 5:25).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Hasn't science disproven Christianity?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Many top scientists were Christians (Newton, Kepler, Collins). The Big Bang Theory aligns
+                        with Genesis 1:1, and the universe’s fine-tuning suggests intelligent design.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How can Jesus be the only way to God?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Jesus uniquely claimed to be God and proved it by His resurrection. If He is who He says He
+                        is, then His claim is absolute (John 14:6).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is religion just a human-made system?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Unlike human philosophies, Christianity is based on historical events-specifically,
+                        Jesus' life, death, and resurrection. Jesus did not come to create a new religion but to
+                        restore our relationship with God (John 17:3).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Was Jesus just a prophet?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Jesus was not just a prophet-He is God in the flesh. Unlike prophets, He forgave
+                        sins, accepted worship, and claimed to be one with God (John 10:30, Mark 2:5-7).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Do Christians blindly follow without questioning?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. The Bible commands believers to "Test everything; hold fast to what is good" (1
+                        Thessalonians 5:21). Many intellectuals and scientists became Christians after deep study
+                        (e.g., C.S. Lewis, Francis Collins).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Are Christian morals arbitrary?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Christian morality is grounded in an eternal, unchanging God. Unlike human laws that
+                        change, God’s moral standards reflect His perfect nature (Malachi 3:6).</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is religion just about controlling people?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Christianity is about freedom, not control. Jesus opposed religious oppression (Matthew 23:4-12).
+                        The Bible teaches free will and that people should choose faith willingly. Christianity frees
+                        people from sin, not enslaves them (John 8:36).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Was Jesus just a wise teacher?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Jesus claimed to be God (John 10:30). He performed miracles and rose from the dead-something no
+                        mere teacher could do. C.S. Lewis said, "Jesus was either Lord, a liar, or a lunatic." There is
+                        no neutral ground.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is Christianity just blind faith?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Christianity is based on evidence (Luke 1:1-4). Historical records confirm Jesus' life, death,
+                        and resurrection. Many scientists, historians, and philosophers became Christians through logic
+                        and study.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>If God is loving, why is there Hell?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Love requires free will-people must choose God or reject Him. Hell is separation from God, not
+                        just punishment. God doesn’t send people to Hell-they choose it by rejecting Him.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Isn’t Christianity outdated?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Jesus’ teachings transformed the world-human rights, hospitals, education, and charity all came
+                        from Christianity. The message of love, forgiveness, and truth is timeless. The Bible speaks to
+                        all generations (Isaiah 40:8).</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Why did God create a world with suffering and extinction?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>God created a perfect world (Genesis 1:31), but sin introduced suffering (Genesis 3). Extinction
+                        is part of the natural cycle, not an argument against God. Christianity teaches that God is
+                        restoring creation (Revelation 21:4).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does Christianity oppress women?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Jesus elevated women in a time when they had few rights. Women were the first witnesses of His
+                        resurrection (Luke 24:1-10). Paul taught that men and women are equal in Christ (Galatians
+                        3:28). Christianity led to major women's rights movements.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is the Bible really a book of love?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The Bible condemns hate and commands love (1 John 4:8). Even its hard teachings are rooted in
+                        love and justice. Jesus taught forgiveness, mercy, and grace-showing that true Christianity is
+                        about love.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does the Bible compare women to cattle?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Genesis 14:16 simply lists people and possessions being recovered; it does not compare women
+                        to cattle. Jesus treated women with dignity, and Paul affirmed that men and women are co-heirs
+                        in Christ (Galatians 3:28).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does Christianity call for the death of homosexuals?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Leviticus 20:13 was part of the Old Testament law, which was fulfilled by Jesus (Matthew
+                        5:17). In the New Testament, Jesus stopped executions for sin (John 8:7). Christianity teaches
+                        that same-sex relationships are not accepted but does not condone violence.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Why did the Old Testament allow slavery?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The Bible regulated slavery to ensure fair treatment, including freeing servants after six years
+                        (Exodus 21:2). The New Testament condemns slave trading (1 Timothy 1:10) and calls for treating
+                        servants as brothers (Philemon 1:16).</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is the Bible eternal and unchanging?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, God's word is eternal (Isaiah 40:8), but some laws were meant for Israel at a specific time.
+                        Jesus fulfilled the Old Testament law (Matthew 5:17), meaning Christians follow His teachings in
+                        the New Testament.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How do Christians decide which parts of the Bible to follow?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Christians don’t "pick and choose"-they follow the moral law given in the New Testament. Old
+                        Testament laws, like dietary restrictions, were fulfilled by Jesus (Mark 7:19). Moral laws, like
+                        honoring God and loving others, remain.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does the Bible promote same-sex relationships?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No, Christianity teaches that same-sex relationships are not part of God’s design (Romans
+                        1:26-27). However, the Old Testament punishment for this is no longer valid because Jesus
+                        fulfilled the law. Christians are called to love all people while standing for biblical truth
+                        (John 8:11).</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does Genesis 1:27 mean humans physically look like God?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No, "image of God" refers to spiritual and moral qualities, not physical appearance. Humans
+                        reflect God's reason, morality, and ability to love. Jesus said God is spirit (John 4:24).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Did humans invent God, or is God real?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The existence of false gods does not disprove the true God. Just like counterfeit money proves
+                        real money exists, myths about gods point to a deeper human understanding that a real God
+                        exists. Christianity is based on historical evidence (Luke 1:1-4).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Are Christians atheists toward other gods?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Atheism denies all gods, while Christianity claims one true God. Rejecting false gods does
+                        not mean rejecting the real God. If Christianity is true, other gods are man-made, but that does
+                        not mean all gods are false.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Has Christianity been responsible for injustices like the Crusades and Inquisitions?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, Christians have done wrong things, but Christianity itself is not to blame. Jesus never
+                        commanded violence or forced conversions (Matthew 5:44). Many of these events were political,
+                        not biblical teachings.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Did Christians persecute Jewish people because of Jesus' death?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. Jesus was theoretically Jewish, and His first followers were Jewish. The New Testament does
+                        not blame all
+                        Jews-only some leaders and the Romans. The Catholic Church officially condemned antisemitism in
+                        Nostra Aetate (1965).</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Did Christianity oppose scientific progress?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The Galileo affair was more about political tensions than science vs. religion. Many scientists
+                        were devout Christians (Newton, Kepler, Pascal). The Church preserved knowledge and helped found
+                        universities.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Did Christians support fascism and forced conversions in history?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Some church leaders wrongly aligned with political powers, but that was not Christian teaching.
+                        Many Christians resisted totalitarian regimes (e.g., Dietrich Bonhoeffer against the Nazis).
+                        Christianity values free will, and forced conversions go against biblical principles
+                        (Deuteronomy 30:19).</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does Christianity align with science, especially with the theory of evolution?</span>
+                    <span class="arrow">▶</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, Christianity aligns with science. The Bible teaches that God created the universe, but it
+                        does not specify how. Evolution can be seen as part of the process God used to create life. Many
+                        Christians believe that God created the natural laws that govern evolution (Genesis 1:1).
+                        Evolution is a process, not a conflict with faith. Christianity explains why life exists,
+                        while science explains how it develops. The Big Bang theroy also aligns with Christianity. God
+                        created the Big Bang, which also aligns with science</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>2025 Christian Faith</p>
+    </footer>
+
+</body>
+
+</html>

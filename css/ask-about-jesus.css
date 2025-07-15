@@ -1,0 +1,337 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    padding-top: 80px;
+}
+
+/* Prevent horizontal scrolling */
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #ffcc00;
+}
+
+h2 {
+    color: #ffcc00;
+    font-size: 1.2em;
+}
+
+h3 {
+    margin-top: 35px;
+    color: #ffde5a;
+    font-size: 1.2em;
+}
+
+/* Ensure all content stays within the screen */
+.container,
+.content,
+.faq,
+.mobile-menu {
+    max-width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #222;
+    padding: 15px 20px;
+    /* Moved slightly left */
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: -40px;
+    z-index: 1000;
+}
+
+/* Navbar Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 10px;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #ffffff;
+}
+
+/* Burger Menu (Hidden by Default) */
+.burger-menu {
+    font-size: 2em;
+    color: #ffcc00;
+    cursor: pointer;
+    display: none;
+    /* Hidden by default */
+    margin-left: auto;
+    /* Aligns it properly */
+}
+
+/* Sidebar Menu */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -250px;
+    width: 250px;
+    height: 100%;
+    background: #222;
+    box-shadow: -4px 0px 10px rgba(0, 0, 0, 0.5);
+    transition: right 0.4s ease-in-out;
+    z-index: 1100;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+}
+
+/* Close Button */
+.close-menu {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 2em;
+    color: #ffcc00;
+    cursor: pointer;
+}
+
+/* Mobile Menu Items */
+.mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.mobile-menu li {
+    padding: 15px 0;
+}
+
+.mobile-menu li a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-size: 1.2em;
+    display: block;
+    transition: color 0.3s;
+}
+
+.mobile-menu li a:hover {
+    color: #ffffff;
+}
+
+/* Active Sidebar */
+.mobile-menu.active {
+    right: 0;
+}
+
+/* Overlay Effect */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    display: none;
+}
+
+/* Show Overlay */
+.overlay.active {
+    display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .nav-links {
+        display: none !important;
+        /* Hide regular navbar */
+    }
+
+    .burger-menu {
+        display: block !important;
+        /* Ensure it appears */
+    }
+}
+
+/* Logo */
+.logo img {
+    height: 50px;
+    cursor: pointer;
+    margin-left: 60px;
+}
+
+/* Logo */
+.logo img {
+    height: 50px;
+    cursor: pointer;
+}
+
+/* Form Container */
+.form-container {
+    background: #1e1e1e;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 600px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Input Fields */
+label {
+    text-align: left;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    padding: 10px;
+    background: #222;
+    color: #fff;
+    border: 1px solid #ffcc00;
+    border-radius: 5px;
+    font-size: 1.1em;
+    resize: none;
+    /* Prevents resizing */
+}
+
+/* Larger Textarea */
+textarea {
+    height: 120px;
+    /* Bigger input field */
+}
+
+/* Animated Button */
+button {
+    background: #ffcc00;
+    color: #222;
+    padding: 12px;
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+    background: #e6b800;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Fixed Footer */
+html,
+body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    background: #222;
+    color: #bbb;
+    padding: 15px;
+    text-align: center;
+    width: 100%;
+    position: relative;
+    bottom: 0;
+}
+
+/* Button while loading */
+.modern-button.loading {
+    background: #ffcc00;
+    pointer-events: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Loader inside button */
+.modern-button .loader {
+    width: 16px;
+    height: 16px;
+    border-width: 2px;
+    margin-left: 5px;
+}
+
+/* Processing Message */
+#processing-message {
+    color: #ffd000;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+    display: none;
+    /* Hidden by default */
+}
+
+#processing-message.show {
+    display: block;
+    /* Show when JavaScript adds the class */
+}
+
+/* Loader Spinner */
+.loader {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: rgb(0, 0, 0);
+    animation: spin 0.8s linear infinite;
+}
+
+/* Spinner Animation */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
