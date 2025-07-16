@@ -1,3 +1,5 @@
+
+
 document.addEventListener("DOMContentLoaded", function () {
     const questions = document.querySelectorAll(".faq-question");
 
@@ -60,4 +62,23 @@ function closeMenu() {
     overlay.classList.remove("active"); // Hide overlay
     nav.style.display = "flex";  // Show regular navbar
 }
+document.getElementById("contact-form").addEventListener("submit", function (event) {
+    event.preventDefault(); // Prevent default form submission
 
+    const sendButton = document.querySelector(".modern-button");
+    const messageElement = document.getElementById("processing-message");
+
+    // Disable button and add loading spinner
+    sendButton.innerHTML = `<span class="loader"></span>`;
+    sendButton.classList.add("loading");
+    sendButton.disabled = true;
+
+    // Show processing message
+    messageElement.textContent = "Please wait while we process your message... this might take up to a minute.";
+    messageElement.classList.add("show");
+
+    // Allow the form to submit normally
+    setTimeout(() => {
+        event.target.submit(); // This will send the form and redirect to thank-you.html
+    }, 2000); // Optional delay
+});
